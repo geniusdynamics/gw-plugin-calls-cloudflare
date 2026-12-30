@@ -1,4 +1,4 @@
-import type { PluginContext, PluginRoute } from "@mailflare/plugin-sdk";
+import type { PluginContext, PluginRoute } from "@genius/workspace-plugin-sdk";
 import { addParticipant, CloudflareVideoError, createApp, listApps, listPresets, type RealtimeApp, type VideoFetch } from "./api";
 import { appIdFrom, cleanGuestName, isAppId, isMeetingId, modeFromParam, pickPreset, readAccount, readConfig } from "./config";
 import { verifyJoin } from "./link";

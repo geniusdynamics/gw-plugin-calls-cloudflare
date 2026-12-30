@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useBranding } from "@mailflare/plugin-sdk/host/components/branding-provider";
+import { useBranding } from "@genius/workspace-plugin-sdk/host/components/branding-provider";
 
 const FALLBACK_ICON = "/icon-96.png";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { Alert, Button, Field, Input, Panel, Select, apiFetch, translate, useLanguage } from "@mailflare/plugin-sdk/ui";
+import { Alert, Button, Field, Input, Panel, Select, apiFetch, translate, useLanguage } from "@genius/workspace-plugin-sdk/ui";
 import strings from "./strings.json";
 
 type Apps = { apps: { id: string; name: string }[]; selected: string | null; fromEnv: boolean };

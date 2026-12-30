@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { Button, Input, Select } from "@mailflare/plugin-sdk/host/design-system";
+import { Button, Input, Select } from "@genius/workspace-plugin-sdk/host/design-system";
 import { CloseIcon, CopyIcon, HandIcon, MicIcon, MicOffIcon, SendIcon } from "./icons";
 import type { ChatLine, Devices, Person } from "./use-call";
 

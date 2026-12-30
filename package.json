@@ -25,7 +25,7 @@
 		"repository": "coworkinc/plugin-calls-cloudflare"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*",
+		"@genius/workspace-plugin-sdk": "*",
 		"@cloudflare/realtimekit": "^2.2.0"
 	},
 	"peerDependencies": {

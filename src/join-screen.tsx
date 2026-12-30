@@ -1,8 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Alert, Button, Panel, translate, useLanguage } from "@mailflare/plugin-sdk/ui";
-import { Spinner } from "@mailflare/plugin-sdk/host/design-system";
+import { Alert, Button, Panel, translate, useLanguage } from "@genius/workspace-plugin-sdk/ui";
+import { Spinner } from "@genius/workspace-plugin-sdk/host/design-system";
 import { Brand } from "./call/brand";
 import { CallScreen } from "./call/call-screen";
 import { Prejoin } from "./call/prejoin";

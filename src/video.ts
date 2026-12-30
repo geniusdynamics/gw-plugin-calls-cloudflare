@@ -1,4 +1,4 @@
-import { defineVideoProvider } from "@mailflare/plugin-sdk/video";
+import { defineVideoProvider } from "@genius/workspace-plugin-sdk/video";
 import { API_HOST, createMeeting, deactivateMeeting, kickAll, listPresets } from "./api";
 import { joinUrlFor, pickPreset, readConfig, VIDEO_ENV } from "./config";
 import { signJoin } from "./link";

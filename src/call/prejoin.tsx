@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Alert, Button, Field, Input } from "@mailflare/plugin-sdk/host/design-system";
+import { Alert, Button, Field, Input } from "@genius/workspace-plugin-sdk/host/design-system";
 import { Brand } from "./brand";
 import { CameraIcon, CameraOffIcon, MicIcon, MicOffIcon } from "./icons";
 import type { Client } from "./use-call";

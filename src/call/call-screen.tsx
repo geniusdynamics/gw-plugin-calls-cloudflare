@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Alert } from "@mailflare/plugin-sdk/host/design-system";
+import { Alert } from "@genius/workspace-plugin-sdk/host/design-system";
 import { Brand } from "./brand";
 import { ControlBar } from "./control-bar";
 import { SidePanel, type PanelName } from "./side-panel";

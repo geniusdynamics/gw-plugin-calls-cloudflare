@@ -1,4 +1,4 @@
-import { definePlugin } from "@mailflare/plugin-sdk";
+import { definePlugin } from "@genius/workspace-plugin-sdk";
 import { API_HOST, listPresets, type VideoFetch } from "./api";
 import { isUnconfigured, missingSettings, pickPreset, readConfig, VIDEO_ENV } from "./config";
 import { routes } from "./routes";

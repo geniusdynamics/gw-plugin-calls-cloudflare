@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
-import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@mailflare/plugin-sdk/host/design-system";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@genius/workspace-plugin-sdk/host/design-system";
 import { CameraIcon, CameraOffIcon, ChatIcon, HandIcon, InfoIcon, LeaveIcon, MicIcon, MicOffIcon, MoreIcon, PeopleIcon, PresentIcon, SettingsIcon } from "./icons";
 import type { PanelName } from "./side-panel";
 
